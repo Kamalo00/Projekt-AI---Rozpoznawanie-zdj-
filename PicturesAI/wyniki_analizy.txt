@@ -1,0 +1,150 @@
+========================================
+NAZWA PLIKU: image1.jpg
+========================================
+**Main Category:** Vehicle
+
+**Brand/Creator:** Volvo
+
+**Exact Model/Type:** Volvo XC90
+
+**Dominant Colors:** Dark Blue, Silver, Black
+
+**Visible Text:** "WOJ 48M" on the license plate
+
+**Context/Setting:** Seaside, with a cloudy sky and a body of water in the background.
+
+========================================
+NAZWA PLIKU: image10.jpg
+========================================
+**Main Category:** Outdoor Activity
+
+**Brand/Creator:** Generic
+
+**Exact Model/Type:** Hiking
+
+**Dominant Colors:** Earthy tones (brown, green, beige), with accents of red and blue
+
+**Visible Text:** None
+
+**Context/Setting:** Mountainous terrain, with a clear blue sky and a few clouds in the background. The image appears to be taken during the daytime, with the sun casting a warm glow over the scene.
+
+========================================
+NAZWA PLIKU: image11.jpg
+========================================
+- Main Category: Electronics
+- Brand/Creator: Samsung
+- Exact Model/Type: Galaxy S22 Ultra
+- Dominant Colors: Gray, Black, White
+- Visible Text: Samsung, Galaxy S22 Ultra
+- Context/Setting: Studio shot / Plain background
+
+========================================
+NAZWA PLIKU: image12.jpg
+========================================
+- Main Category: Monument
+- Brand/Creator: Generic
+- Exact Model/Type: Eiffel Tower
+- Dominant Colors: Brown, Green, Blue
+- Visible Text: None
+- Context/Setting: Outdoor, Paris, France
+
+========================================
+NAZWA PLIKU: image13.jpg
+========================================
+Main Category: Animal
+Brand/Creator: Generic
+Exact Model/Type: Beagle
+Dominant Colors: Brown, White, Black
+Visible Text: None
+Context/Setting: Living room, with a couch and a plant in the background.
+
+========================================
+NAZWA PLIKU: image2.jpg
+========================================
+- Main Category: Vehicle
+- Brand/Creator: Porsche
+- Exact Model/Type: 911 GTS
+- Dominant Colors: White, Black, Yellow
+- Visible Text: SK 711 WH
+- Context/Setting: Park, grassy area, trees in the background.
+
+========================================
+NAZWA PLIKU: image3.jpg
+========================================
+**Main Category:** Vehicle
+
+**Brand/Creator:** Generic (Fiat)
+
+**Exact Model/Type:** Fiat 126
+
+**Dominant Colors:** Red, White, Black
+
+**Visible Text:** KBZ 6483 (License Plate)
+
+**Context/Setting:** Street, possibly a city or urban area, with a stone wall in the background.
+
+========================================
+NAZWA PLIKU: image4.jpg
+========================================
+- Main Category: Vehicle
+- Brand/Creator: Mercedes-Benz
+- Exact Model/Type: Mercedes-AMG GT
+- Dominant Colors: White, Black, Red
+- Visible Text: None
+- Context/Setting: Studio shot / Plain background
+
+========================================
+NAZWA PLIKU: image5.jpg
+========================================
+- Main Category: Vehicle
+- Brand/Creator: Ferrari
+- Exact Model/Type: F40
+- Dominant Colors: Red, Black, Silver
+- Visible Text: F40 DMS
+- Context/Setting: Studio shot / Plain background
+
+========================================
+NAZWA PLIKU: image6.jpg
+========================================
+**Main Category:** Vehicle
+
+**Brand/Creator:** Solaris
+
+**Exact Model/Type:** Solaris Urbino 18 electric bus
+
+**Dominant Colors:** Green, Black, White
+
+**Visible Text:** "SOLARIS" on the front of the bus
+
+**Context/Setting:** Urban setting, likely a city street or bus station, with a plain background.
+
+========================================
+NAZWA PLIKU: image7.png
+========================================
+- Main Category: Vehicle
+- Brand/Creator: Generic
+- Exact Model/Type: Unspecified
+- Dominant Colors: Gray, Green, Blue
+- Visible Text: None
+- Context/Setting: Studio shot / Plain background
+
+========================================
+NAZWA PLIKU: image8.jpg
+========================================
+Main Category: Vehicle
+Brand/Creator: Mansory
+Exact Model/Type: G 63 AMG
+Dominant Colors: Green, Black, White
+Visible Text: "MANSORY" on the front license plate
+Context/Setting: Urban setting, likely a city street or a parking lot.
+
+========================================
+NAZWA PLIKU: image9.jpg
+========================================
+Main Category: Vehicle
+Brand/Creator: Generic
+Exact Model/Type: Sedan
+Dominant Colors: Red, Black, White
+Visible Text: ND-9642
+Context/Setting: Dark, rainy night, with streetlights and buildings in the background. The car is parked in front of a building, and there are no other vehicles or people visible. The overall atmosphere is one of mystery and intrigue.
+
